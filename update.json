@@ -1,0 +1,5 @@
+{
+  "version": "1.5.1",
+  "url": "https://github.com/lrbasham/nagromancer-updates/raw/main/Nagromancer-Setup.exe",
+  "notes": "Crash-safe saving (profiles and settings can't be wiped by a crash), much faster item scans, no more stuck keys, and the Paragon picture no longer pops up when you level up mid-fight."
+}

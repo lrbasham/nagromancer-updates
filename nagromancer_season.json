@@ -1,0 +1,545 @@
+{
+ "season": "Season 16 - Tyrael's Gambit",
+ "updated": "2026-12-03",
+ "affixes": [
+  "Maximum Life",
+  "Armor",
+  "Total Armor",
+  "All Resistance",
+  "Resistance to All Elements",
+  "Fire Resistance",
+  "Cold Resistance",
+  "Lightning Resistance",
+  "Poison Resistance",
+  "Shadow Resistance",
+  "Dodge Chance",
+  "Damage Reduction",
+  "Damage Reduction from Close Enemies",
+  "Damage Reduction from Distant Enemies",
+  "Damage Reduction while Fortified",
+  "Damage Reduction while Healthy",
+  "Damage Reduction from Burning Enemies",
+  "Damage Reduction from Poisoned Enemies",
+  "Damage Reduction from Vulnerable Enemies",
+  "Barrier Generation",
+  "Fortify Generation",
+  "Life on Kill",
+  "Life per Second",
+  "Life On Hit",
+  "Healing Received",
+  "Potion Capacity",
+  "Maximum Resource",
+  "Resource Generation",
+  "Resource Cost Reduction",
+  "Cooldown Reduction",
+  "Ultimate Cooldown Reduction",
+  "Movement Speed",
+  "Attack Speed",
+  "Basic Skill Attack Speed",
+  "Critical Strike Chance",
+  "Critical Strike Damage",
+  "Vulnerable Damage",
+  "Overpower Damage",
+  "Damage to Close Enemies",
+  "Damage to Distant Enemies",
+  "Damage to Crowd Controlled Enemies",
+  "Damage to Injured Enemies",
+  "Damage to Healthy Enemies",
+  "Damage to Slowed Enemies",
+  "Damage to Stunned Enemies",
+  "Damage to Burning Enemies",
+  "Damage to Poisoned Enemies",
+  "Damage to Chilled Enemies",
+  "Damage to Frozen Enemies",
+  "Damage while Healthy",
+  "Damage while Fortified",
+  "Damage while Berserking",
+  "Damage while Shapeshifted",
+  "Strength",
+  "Intelligence",
+  "Willpower",
+  "Dexterity",
+  "All Stats",
+  "Lucky Hit Chance",
+  "Core Skill Damage",
+  "Basic Skill Damage",
+  "Ultimate Skill Damage",
+  "Mastery Skill Damage",
+  "Shout Skill Damage",
+  "Physical Damage",
+  "Fire Damage",
+  "Cold Damage",
+  "Lightning Damage",
+  "Poison Damage",
+  "Shadow Damage",
+  "Non-Physical Damage",
+  "Damage Over Time",
+  "Thorns",
+  "Block Chance",
+  "Blocked Damage Reduction",
+  "Crowd Control Duration",
+  "Slow Duration Reduction",
+  "Control Impaired Duration Reduction",
+  "Minion Damage",
+  "Minion Life",
+  "Minion Attack Speed",
+  "Summoning Damage",
+  "Spirit Cost Reduction",
+  "Maximum Spirit",
+  "Maximum Fury",
+  "Maximum Essence",
+  "Maximum Energy",
+  "Maximum Mana",
+  "Maximum Faith",
+  "Energy Regeneration",
+  "Mana Regeneration",
+  "Spirit Generation",
+  "Essence Regeneration",
+  "Chance for Core Skills to Hit Twice",
+  "Berserking Duration",
+  "Shadow Clone Damage",
+  "Imbuement Skill Damage",
+  "Trap Skill Damage",
+  "Marksman Skill Damage",
+  "Cutthroat Skill Damage",
+  "Werewolf Skill Damage",
+  "Werebear Skill Damage",
+  "Earth Skill Damage",
+  "Storm Skill Damage",
+  "Companion Skill Damage",
+  "Blood Skill Damage",
+  "Bone Skill Damage",
+  "Darkness Skill Damage",
+  "Corpse Skill Damage",
+  "Curse Skill Damage",
+  "Pyromancy Skill Damage",
+  "Frost Skill Damage",
+  "Shock Skill Damage",
+  "Conjuration Skill Damage",
+  "Weapon Mastery Skill Damage",
+  "Brawling Skill Damage",
+  "Overpower Chance"
+ ],
+ "uniques": [
+  "Arioc's Needle",
+  "Henri's Perquisition",
+  "Leoric's Crown",
+  "Messerschmidt's Reaver",
+  "Nemesis Bracers",
+  "The Furnace",
+  "In-Geom",
+  "Squirt's Blouse",
+  "Stone of Jordan"
+ ],
+ "aspects": [],
+ "notes": "Edit and host this file on your site; set season_data_url in nagromancer_settings.json.",
+ "season_number": 16,
+ "season_name": "Tyrael's Gambit",
+ "patch": "3.3.0",
+ "season_start": "2026-12-01",
+ "max_level": 70,
+ "level_skill_points": 69,
+ "bonus_skill_points": 14,
+ "season_ranks": {
+  "skill_points": 11,
+  "paragon_points": 42
+ },
+ "tips": [
+  {
+   "id": "wp_leveling",
+   "cat": "warplans",
+   "goals": [
+    "Leveling"
+   ],
+   "rank": 90,
+   "title": "War Plans: Helltide activity + Hellmouth",
+   "why": "Two points in Hellmouth make Helltides your fastest XP; Helltide points unlock Greater Helltides."
+  },
+  {
+   "id": "wp_rewards",
+   "cat": "warplans",
+   "goals": [
+    "Max DPS",
+    "Max Survivability",
+    "Balanced"
+   ],
+   "rank": 70,
+   "title": "War Plans: reward nodes for your missing gear",
+   "why": "Up to 3 points per reward type raises its chance. Respecs cost Marks of Wisdom, not gold."
+  },
+  {
+   "id": "wp_speed",
+   "cat": "warplans",
+   "goals": [
+    "Speed Farming"
+   ],
+   "rank": 85,
+   "title": "War Plans: activity nodes for your farm",
+   "why": "Helltide points unlock Greater Helltides; Nightmare Dungeon points unlock Escalation Dungeons."
+  },
+  {
+   "id": "wp_pit",
+   "cat": "warplans",
+   "goals": [
+    "Pit Push",
+    "Tower"
+   ],
+   "rank": 60,
+   "title": "Pit: activate Cursed Machines when leveling glyphs",
+   "why": "Each active machine counts glyph upgrade chance as 5 tiers higher. Cursed Merchant adds Artificer's Stones.",
+   "needs_avail": "at_max"
+  },
+  {
+   "id": "boon_gold",
+   "cat": "boons",
+   "goals": [
+    "Max DPS",
+    "Max Survivability",
+    "Balanced",
+    "Speed Farming"
+   ],
+   "rank": 75,
+   "title": "Tyrael's Boons: Scent of Gold",
+   "why": "+50% chance for Legendaries while you're still filling slots. Refunds cost gold per point (the in-game tooltip read 10,000; the PTR said 5,000,000), so check the price before you respec."
+  },
+  {
+   "id": "boon_trash",
+   "cat": "boons",
+   "goals": [
+    "Pit Push",
+    "Tower",
+    "Max DPS"
+   ],
+   "rank": 72,
+   "coach": [
+    "minmax"
+   ],
+   "title": "Tyrael's Boons: Trash for Treasure to the end",
+   "why": "Its last node unlocks the Greater Temper recipe: turn a tempered stat into a Greater Affix.",
+   "needs_avail": "at_max"
+  },
+  {
+   "id": "farm_mythic",
+   "cat": "mythic",
+   "goals": [
+    "*"
+   ],
+   "rank": 80,
+   "needs": "mythic",
+   "title": "Mythic missing: Reaper lair in Zarbinzet",
+   "why": "Corrupted + Fractured Reaper drop Mythic Uniques, best at high Torment. Prime Evil Council is the other option.",
+   "needs_avail": "mythics"
+  },
+  {
+   "id": "farm_capstone",
+   "cat": "mythic",
+   "goals": [
+    "Pit Push",
+    "Tower",
+    "Max DPS"
+   ],
+   "rank": 40,
+   "title": "Capstone Dungeons are open at Torment 10+",
+   "why": "Permanent now and tuned to Torment 13: a check that you're ready to push.",
+   "needs_avail": "capstone"
+  },
+  {
+   "id": "cinders",
+   "cat": "helltide",
+   "goals": [
+    "*"
+   ],
+   "rank": 50,
+   "title": "Spend Aberrant Cinders before 5,000",
+   "why": "They no longer reset, but at the cap they stop dropping. Two Helltides run every hour (second one 30 min later)."
+  },
+  {
+   "id": "season_ranks",
+   "cat": "boons",
+   "goals": [
+    "*"
+   ],
+   "rank": 45,
+   "title": "Season ranks: 11 skill + 42 paragon points",
+   "why": "Bonus points from season ranks. Enter them in Fix By Hand so the plan counts them."
+  },
+  {
+   "id": "horadric",
+   "cat": "boons",
+   "goals": [
+    "Max DPS",
+    "Pit Push",
+    "Tower",
+    "Balanced"
+   ],
+   "rank": 55,
+   "coach": [
+    "regular",
+    "minmax"
+   ],
+   "title": "Horadric jewelry counts as +1 talisman set piece",
+   "why": "One charm plus Horadric jewelry gets a 2-piece bonus. Transmute a Legendary to Horadric for 5 Set Charms.",
+   "min_level": 1
+  },
+  {
+   "id": "leveling_gear",
+   "cat": "helltide",
+   "goals": [
+    "*"
+   ],
+   "rank": 95,
+   "max_level": 69,
+   "title": "Leveling gear is temporary",
+   "why": "Drops follow your level, so wear the highest item power and save materials for level 70."
+  },
+  {
+   "id": "torment_unlock",
+   "cat": "warplans",
+   "goals": [
+    "*"
+   ],
+   "rank": 88,
+   "needs_stage": "pre_torment",
+   "title": "Next: unlock Torment 1",
+   "why": "Ancestral items (the only ones with Greater Affixes), masterworking and Mythics start there."
+  }
+ ],
+ "affix_weights_note": "Reported S16: some glove/weapon crit damage became additive; prefer Vulnerable Damage, Core Skill Ranks, Attack Speed on gloves.",
+ "gear_rules": {
+  "max_level": 70,
+  "penitent_level": 50,
+  "obol_ga_level": 70,
+  "mythic_min_torment": 1,
+  "capstone_min_torment": 10,
+  "masterwork_needs_torment": true,
+  "greater_temper_needs_torment": true,
+  "occultist_level": 25,
+  "paragon_level": 70
+ },
+ "journey": [
+  {
+   "jid": "pet",
+   "level": 1,
+   "kind": "journey",
+   "task": "Equip a pet: Wardrobe → Pets. No pet yet? Do the Faithful Companion quest in Kyovashad. It picks up gold and materials for you."
+  },
+  {
+   "jid": "mercs",
+   "level": 1,
+   "kind": "journey",
+   "task": "Own Vessel of Hatred? Hire a Mercenary at The Den in Nahantu and set a second one as your Reinforcement (2 helpers)."
+  },
+  {
+   "jid": "difficulty_up",
+   "level": 8,
+   "kind": "journey",
+   "task": "If enemies melt, raise the difficulty (Hard, then Expert): more XP and gold per kill."
+  },
+  {
+   "jid": "blacksmith",
+   "level": 10,
+   "kind": "journey",
+   "done_on": "blacksmith",
+   "task": "Visit the Blacksmith: salvage gear you don't use and temper your weapon."
+  },
+  {
+   "jid": "alchemist",
+   "level": 15,
+   "kind": "journey",
+   "done_on": "alchemist",
+   "task": "Visit the Alchemist: craft an elixir for bonus XP and keep one running."
+  },
+  {
+   "jid": "jeweler",
+   "level": 20,
+   "kind": "journey",
+   "done_on": "jeweler",
+   "task": "Visit the Jeweler (unlocks around level 20): socket gems into your gear."
+  },
+  {
+   "jid": "occultist",
+   "level": 25,
+   "kind": "journey",
+   "done_on": "occultist",
+   "task": "Occultist unlocks: imprint your best aspects from the Codex of Power onto your gear."
+  },
+  {
+   "jid": "penitent",
+   "level": 50,
+   "kind": "journey",
+   "task": "Comfortable? Switch to Penitent difficulty for faster XP on the way to 70."
+  },
+  {
+   "jid": "lv70",
+   "level": 70,
+   "kind": "journey",
+   "task": "Level 70: Paragon opens. Move to Torment 1 for Ancestral gear and switch to your endgame build."
+  },
+  {
+   "jid": "s16_quest",
+   "level": 1,
+   "kind": "journey",
+   "task": "Start the Tyrael's Gambit seasonal questline: it unlocks the season's systems and, later, the Reaper boss pair."
+  },
+  {
+   "jid": "s16_boons",
+   "level": 5,
+   "kind": "journey",
+   "task": "Tyrael's Boons: spend points on Scent of Gold first (more XP, gold, materials; last node +50% Legendary find). Respecs cost 5M gold per point."
+  },
+  {
+   "jid": "s16_ashes",
+   "level": 10,
+   "kind": "journey",
+   "task": "Spend Smoldering Ashes on a Season Blessing (urn) from your Season Journey; pick salvage materials or reputation while leveling."
+  },
+  {
+   "jid": "s16_tactics",
+   "level": 70,
+   "kind": "journey",
+   "task": "Lord of Hatred: put War Plans Tactics points (up to 3 per node) into the activities you farm; respecs cost Marks of Wisdom."
+  },
+  {
+   "jid": "s16_horadric",
+   "level": 70,
+   "kind": "journey",
+   "done_on": "cube",
+   "task": "Horadric Cube: turn a Legendary that fits your Talisman set into a Horadric item (jewelry adds +1 to that set's bonus count)."
+  },
+  {
+   "jid": "s16_reapers",
+   "level": 70,
+   "kind": "journey",
+   "task": "After the seasonal questline: farm the Corrupted + Fractured Reapers lair boss in Zarbinzet for Mythic Uniques (best at high Torment)."
+  },
+  {
+   "jid": "s16_trash",
+   "level": 70,
+   "kind": "journey",
+   "task": "Tyrael's Boons: finish Trash for Treasure to unlock the Greater Temper cube recipe and Scrolls of Restoration from Ancestral salvage."
+  }
+ ],
+ "tier_list": {
+  "source": "Mein-MMO Season 16 endgame tier list, 30 Nov 2026 (from PTR testing; refresh after launch)",
+  "url": "https://mein-mmo.de/en/diablo-4-season-16-tier-list-the-best-builds-in-endgame,1598372/",
+  "classes": {
+   "Barbarian": {
+    "S": [
+     "Flay",
+     "Whirlwind"
+    ],
+    "A": [
+     "Double Swing",
+     "Challenge Call",
+     "Frenzy",
+     "Earthquake",
+     "Death Blow"
+    ],
+    "B": [
+     "HOTA"
+    ]
+   },
+   "Druid": {
+    "S": [
+     "Trample"
+    ],
+    "A": [
+     "Companion",
+     "Earthquake",
+     "Cataclysm",
+     "Shred",
+     "Lacerate"
+    ],
+    "B": [
+     "Lightning Storm",
+     "Boulder",
+     "Pulverize"
+    ]
+   },
+   "Spiritborn": {
+    "S": [
+     "Evade"
+    ],
+    "A": [
+     "Stinger"
+    ],
+    "B": [
+     "Thrash",
+     "Rake",
+     "Quill Volley",
+     "Crushing Hand"
+    ]
+   },
+   "Warlock": {
+    "S": [
+     "Dread Claws"
+    ],
+    "A": [
+     "Blazing Scream"
+    ],
+    "B": [
+     "Apocalypse",
+     "Minion"
+    ]
+   },
+   "Rogue": {
+    "S": [
+     "Rain of Arrows",
+     "Dance of Knives"
+    ],
+    "A": [
+     "Flurry",
+     "Cold Penetrating Shot",
+     "Shadow",
+     "Twisting Blades",
+     "Death Trap"
+    ],
+    "B": [
+     "Rapid Fire"
+    ]
+   },
+   "Paladin": {
+    "S": [
+     "Blessed Shield",
+     "Shield Charge"
+    ],
+    "A": [
+     "Auradin",
+     "Divine Lance",
+     "Advance"
+    ],
+    "B": [
+     "Blessed Hammer"
+    ]
+   },
+   "Necromancer": {
+    "S": [],
+    "A": [
+     "Bone Spirit",
+     "Minion",
+     "Golem"
+    ],
+    "B": [
+     "Blood Wave",
+     "Corpse Explosion"
+    ]
+   },
+   "Sorcerer": {
+    "S": [
+     "Firewall",
+     "Ball Lightning",
+     "Meteor"
+    ],
+    "A": [
+     "Blizzard",
+     "Incinerate",
+     "Ice Spikes"
+    ],
+    "B": [
+     "Ice Shards",
+     "Hydra"
+    ]
+   }
+  }
+ }
+}
